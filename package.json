@@ -1,0 +1,24 @@
+{
+  "name": "notenpilot",
+  "version": "0.10.0",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0 --port 4173"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "Notenpilot – KI-Klaviernoten und MIDI aus Musikdateien, direkt im Browser (PWA)",
+  "dependencies": {
+    "@spotify/basic-pitch": "^1.0.1",
+    "@tonejs/midi": "^2.0.28",
+    "abcjs": "^6.7.3"
+  },
+  "devDependencies": {
+    "playwright": "^1.65.1",
+    "vite": "^8.4.0"
+  },
+  "type": "module"
+}
